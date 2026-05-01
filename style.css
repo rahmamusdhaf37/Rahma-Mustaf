@@ -1,0 +1,81 @@
+/* BODY */
+body {
+  background-image: url(Images/blue\ backg.jpg);
+  background-size: cover;
+  background-color: hsl(340, 100%, 97%);
+  color: rgb(6, 6, 6);
+  margin: 0;
+  padding: 0;
+}
+
+/* HEADER */
+header {
+  background-color: rgb(101, 123, 219);
+  text-align: center;
+  padding: 20px;
+}
+img {
+  border-radius: 12px;
+  border: 3px solid rgb(36, 54, 118);
+  max-width: 100%;
+  height: auto;
+}
+/* HEADINGS */
+h1 {
+  color: rgb(139, 63, 211);
+}
+
+h2 {
+  color: hsl(300, 70%, 40%);
+}
+h3{
+    color: #8430a6;
+}
+/* PARAGRAPHS */
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+li {
+  padding: 5px 0;
+}
+
+.fg{
+    color: #10084d;
+}
+#Nb{
+    color: #770d7b;
+}
+/* Definition list container */
+dl {
+  background-color: hsl(285, 72%, 55%);
+  padding: 20px;
+  border-radius: 12px;
+  border: 2px solid rgb(37, 196, 205);
+}
+
+/* Terms (dt) */
+dt {
+  font-weight: bold;
+  color: rgb(12, 85, 95);
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* Descriptions (dd) */
+dd {
+  margin-left: 20px;
+  color: rgb(60, 60, 60);
+  background-color: rgba(255, 194, 209, 0.3);
+  padding: 8px;
+  border-radius: 8px;
+}
+
+/* FOOTER */
+footer {
+  background-color: rgb(101, 71, 183);
+  text-align: center;
+  font-size: large;
+  font-weight: bold;
+}
